@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieVerse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div id="logo">🎬 MovieVerse </div>
+        <div id="searchtab">
+        <input type="text" placeholder="Search">
+        <button id="search" type="button"><img src="images/search.png" alt="Search"></button>
+        </div>
+        <div id="icons">
+        <a href="#home" id="home-icon"><img src="images/home.png"></a>
+        <a href="#fav" id="heart"><img src="images/heart.png"></a>
+        <a id="mode"><img src="images/mode.png"></a>
+        </div>
+    </header>
+    <section class="hero-section"  id="home">
+        <img src="images/banner.jpg" alt="Featured Movie Banner" class="hero-img">
+            <div class="hero-content">
+                <h1>Top Pick: Interstellar</h1>
+                <p>Explore the mysteries of time and space in this sci-fi masterpiece.</p>
+                <button>Watch Now</button>
+            </div>
+    </section>
+    <section class="movie" id="trending">
+        <h2>Trending Movies</h2>
+        <div class="loader" id="loader"></div>
+        <div class="movie-grid" id="trending-grid"></div>
+    </section>
+    <section class="movie" id="fav">
+        <h2>Your Favourites</h2>
+        <div class="movie-grid" id="favorites-grid"></div>
+    </section>
+    <div id="toast"></div>
+    <footer><p>&copy; 2025 MovieVerse. Built with 💙 by Sneha.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
